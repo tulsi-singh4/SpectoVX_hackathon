@@ -54,3 +54,6 @@ Changes saved in one window will appear in the other.
 This is a hackathon MVP, not a production identity/security system. The workspace ID acts as a demo sharing key.
 For production, add authentication, per-user authorization, encrypted transport (HTTPS), audit logs,
 stronger merge rules, schema validation, rate limiting and automated backups.
+
+
+**Developed with ♥️ by :** [Tulsi Singh](https://github.com/tulsi-singh4)
